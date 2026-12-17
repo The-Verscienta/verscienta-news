@@ -19,7 +19,6 @@ defmodule VerscientaNews.Catalog.Article do
 
   use KilnCMS.CMS.Content,
     type: :article,
-    plural: :articles,
     domain: VerscientaNews.Catalog,
     excerpt?: true,
     schema_org_type: "NewsArticle",
