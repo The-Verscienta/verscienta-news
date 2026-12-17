@@ -1,4 +1,4 @@
-# Architecture — Verscienta News on KilnCMS v1.0.0
+# Architecture — Verscienta News on KilnCMS v1.16.1
 
 Slice 1 scope is `docs/slice-1.md`. The public page is the fired Kiln alias `/[field:category]/[slug]`.
 
@@ -41,7 +41,7 @@ AshAuthentication. Svelte sessions are unspecified because Slice 1 has no Svelte
 
 | Layer | Choice |
 |---|---|
-| Backend | `kiln_cms` v1.0.0 submodule, overlay `projects/verscienta_news/` |
+| Backend | `kiln_cms` v1.16.1 submodule, overlay `projects/verscienta_news/` |
 | Poll | Oban, Req, Floki, ElixirFeedParser. Ollama optional, profile `ml` |
 | Search | Kiln Postgres full text |
 | Database | Postgres 16 with the `vector` extension, because Kiln's repo registers that type. Semantic search stays off |

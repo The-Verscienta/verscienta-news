@@ -1,0 +1,14 @@
+.git
+**/.DS_Store
+**/_build
+**/deps
+**/node_modules
+frontend
+docs
+# A local dev copy of the overlay inside the core checkout. The image takes
+# the committed one from projects/verscienta_news instead.
+kiln_cms/projects/verscienta_news
+kiln_cms/test/verscienta_news
+kiln_cms/config/project.exs
+kiln_cms/config/project_deps.exs
+kiln_cms/config/project.lock

@@ -24,7 +24,7 @@ Order after exit is in `docs/slice-1.md`.
 
 | Layer | Choice |
 |---|---|
-| Backend | KilnCMS v1.0.0 submodule plus overlay `projects/verscienta_news/` |
+| Backend | KilnCMS v1.16.1 submodule plus overlay `projects/verscienta_news/` |
 | Reader | Fired Kiln page |
 | Database | PostgreSQL 16. The `vector` extension is required because Kiln registers that type. Semantic search stays off |
 | Search | Kiln Postgres full text |

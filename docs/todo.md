@@ -12,13 +12,13 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done
 
 ## Phase 0 — Foundation & Project Setup (1–2 weeks) — ✅ DONE
 
-Goal: a running KilnCMS v1.0.0 + overlay app, CI/CD, and local dev environment everyone can reproduce.
+Goal: a running KilnCMS v1.16.1 + overlay app, CI/CD, and local dev environment everyone can reproduce.
 
 These checkboxes were closed against the standalone Verscienta app and an early overlay scaffold. They are not Slice 1 exit evidence. Slice 1 work is Phase 1 below, and the tests are in `docs/slice-1.md`.
 
 ### Tooling & Environment
-- [x] Install/standardize Elixir + OTP versions (`.tool-versions` via asdf/mise). *(`.tool-versions` pins Erlang 27.3.4.15 / Elixir 1.19.5, matching `kiln_cms`; `Dockerfile` ARGs match)*
-- [x] Generate Phoenix 1.7+ app with LiveView and Tailwind. *(Phoenix 1.8.7 — now via KilnCMS v1.0.0 submodule `kiln_cms/`)*
+- [x] Install/standardize Elixir + OTP versions (`.tool-versions` via asdf/mise). *(`.tool-versions` pins Erlang 29.1.1 / Elixir 1.20.4 / Node 22.23.5, matching `kiln_cms` v1.16.1; `Dockerfile` ARGs match)*
+- [x] Generate Phoenix 1.7+ app with LiveView and Tailwind. *(Phoenix 1.8.7 — now via KilnCMS v1.16.1 submodule `kiln_cms/`)*
 - [x] Initialize git repo, `.gitignore`, branch protection on `main`. *(repo + .gitignore done; branch protection verified — Phase 0 closed)*
 - [x] Add `Ash` + `AshPostgres` + `AshPhoenix` and configure the default Ash domain(s). *(via Kiln overlay `projects/verscienta_news/` + `config/project.exs`)*
 - [x] Configure PostgreSQL 16+ for local dev (Docker Compose service).
